@@ -5,8 +5,11 @@ Slides das aulas em PDF. Esta pasta cresce aos poucos: cada aula só aparece aqu
 | Aula | Tema | Seções | Slides | Atividades para fixar |
 |------|------|--------|--------|-----------------------|
 | 1 | Introdução ao C++ I | 1.1 a 1.3 | [Aula_01_Modulo08_Cpp.pdf](aula-01/Aula_01_Modulo08_Cpp.pdf) | [`unidade-01/`](../unidade-01/exercicios.md): nível fácil (F1 a F5) |
+| 2 | Introdução ao C++ II | 1.4 a 1.6 | [Aula_02_Modulo08_Cpp.pdf](aula-02/Aula_02_Modulo08_Cpp.pdf) | [`unidade-01/`](../unidade-01/exercicios.md): níveis intermediário e difícil (I1 a I5, D1 a D5) |
 
-## O que a Aula 1 cobre
+As Aulas 1 e 2 formam a **unidade 1**.
+
+## Aula 1 – Introdução ao C++ I
 
 - **1.1 História e evolução do C++:** da linguagem *C with Classes* (1979) ao C++ (1983) e ao padrão C++17, que usamos no curso.
 - **1.2 Ambiente de desenvolvimento:** editor, compilador e depurador; como conferir a instalação (`g++ --version`) e compilar com `g++ -std=c++17 -Wall -Wextra main.cpp -o programa`. O passo a passo de instalação está em [`unidade-01/INSTALACAO-DO-COMPILADOR.md`](../unidade-01/INSTALACAO-DO-COMPILADOR.md).
@@ -14,9 +17,20 @@ Slides das aulas em PDF. Esta pasta cresce aos poucos: cada aula só aparece aqu
 - **Exemplos 1 a 3:** primeiro programa completo, declaração e inicialização, expressões aritméticas.
 - **Atividades 1 a 3 (feitas em sala):** instalação e compilação, variáveis e tipos, operadores.
 
+## Aula 2 – Introdução ao C++ II
+
+- **1.4 Entrada e saída com `iostream`:** `std::cin`, `std::cout` e `std::cerr`; verificar se a leitura funcionou antes de usar o valor (`if (!(std::cin >> idade))`); ler frases com `std::getline` e cuidar do que sobra no *buffer* (`std::cin >> std::ws`).
+- **1.5 Comentários e documentação:** comentar o motivo, não repetir a instrução; cabeçalho com objetivo, entradas, saídas e instruções de compilação.
+- **1.6 Prática e síntese da unidade.**
+- **Exemplos 4 a 6:** leitura de idade com validação, nome completo com `getline`, comentários úteis.
+- **Atividades 4 e 5 (feitas em sala):** entrada e saída formatada (`<iomanip>`, `std::fixed` e `std::setprecision`) e documentação de um programa anterior.
+- **Projeto integrador:** *Calculadora de consumo* (produto, preço, quantidade e desconto, com validação e resumo da compra). Na lista de atividades é a **D1**.
+
 ## Depois da aula
 
-As atividades de fixação estão em [`unidade-01/exercicios.md`](../unidade-01/exercicios.md). Com o conteúdo desta aula você já consegue resolver o **nível fácil**:
+As atividades de fixação estão em [`unidade-01/exercicios.md`](../unidade-01/exercicios.md).
+
+### Depois da Aula 1: nível fácil
 
 | Atividade | Combina com |
 |-----------|-------------|
@@ -26,7 +40,20 @@ As atividades de fixação estão em [`unidade-01/exercicios.md`](../unidade-01/
 | 🟢 F4 – Conversor de temperatura | Seções 1.3 (tipos) e operadores; atenção à divisão inteira |
 | 🟢 F5 – Troca de variáveis: achando o defeito | Seção 1.3 (atribuição); o enunciado apresenta o `std::swap` |
 
-Os níveis intermediário e difícil usam assuntos que ainda vão ser vistos (por exemplo `std::getline` e a formatação da saída), então deixe-os para depois das próximas aulas.
+### Depois da Aula 2: níveis intermediário e difícil
+
+| Atividade | Combina com |
+|-----------|-------------|
+| 🟡 I1 – Média de notas com formatação | Atividade 4 da aula (`std::fixed` e `std::setprecision`) |
+| 🟡 I2 – Refatorando para ficar legível | Atividade 5 da aula (nomes claros e cabeçalho) |
+| 🟡 I3 – Cadastro rápido: o bug do `getline` | Exemplo 5 (`getline` e o *buffer*) |
+| 🟡 I4 – Calculadora de IMC com validação | Exemplo 4 (validar a leitura) e formatação da saída |
+| 🟡 I5 – Explorando tipos: tamanhos e limites | Seção 1.3 (tipos); o enunciado apresenta `sizeof` e `std::numeric_limits` |
+| 🔴 D1 – Projeto da unidade: Calculadora de consumo | Projeto integrador da aula |
+| 🔴 D2 – Nota fiscal alinhada | Seções 1.4 e 1.6; o enunciado apresenta `std::setw`, `std::left` e `std::right` |
+| 🔴 D3 – Conversão encadeada de unidades | Operadores (Aula 1) e formatação da saída |
+| 🔴 D4 – Dinheiro sem surpresa | Precisão do `double` (Aula 1) e formatação da saída |
+| 🔴 D5 – Relógio: segundos para dias, horas, minutos e segundos | Divisão inteira e resto; o enunciado apresenta `std::setfill` e `std::setw` |
 
 ## Como trazer as aulas novas para a sua cópia
 

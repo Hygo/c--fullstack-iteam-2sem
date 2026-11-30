@@ -14,7 +14,7 @@ Como a nota é calculada: [AVALIACAO.md](AVALIACAO.md).
 
 | Pasta | Conteúdo | Atividades | Situação |
 |-------|----------|------------|----------|
-| [`aulas/`](aulas/) | Slides das aulas (PDF) | — | Liberado: Aula 1 |
+| [`aulas/`](aulas/) | Slides das aulas (PDF) | — | Liberado: Aulas 1 e 2 |
 | [`unidade-01/`](unidade-01/) | Introdução ao C++ | 15 (5 🟢 · 5 🟡 · 5 🔴) | Liberado |
 | `unidade-02/` | Estruturas de controle | 15 (5 🟢 · 5 🟡 · 5 🔴) | Em breve |
 | `unidade-03/` | Funções e ponteiros | 15 (5 🟢 · 5 🟡 · 5 🔴) | Em breve |
