@@ -7,8 +7,9 @@ Slides das aulas em PDF. Esta pasta cresce aos poucos: cada aula só aparece aqu
 | 1 | Introdução ao C++ I | 1.1 a 1.3 | [Aula_01_Modulo08_Cpp.pdf](aula-01/Aula_01_Modulo08_Cpp.pdf) | [`unidade-01/`](../unidade-01/exercicios.md): nível fácil (F1 a F5) |
 | 2 | Introdução ao C++ II | 1.4 a 1.6 | [Aula_02_Modulo08_Cpp.pdf](aula-02/Aula_02_Modulo08_Cpp.pdf) | [`unidade-01/`](../unidade-01/exercicios.md): níveis intermediário e difícil (I1 a I5, D1 a D5) |
 | 5 | Funções e ponteiros I | 3.1 a 3.4 | [Aula_05_Modulo08_Cpp.pdf](aula-05/Aula_05_Modulo08_Cpp.pdf) | [`unidade-03/`](../unidade-03/exercicios.md): F1, F2, F4, I2 e I3 |
+| 6 | Funções e ponteiros II | 3.5 a 3.8 | [Aula_06_Modulo08_Cpp.pdf](aula-06/Aula_06_Modulo08_Cpp.pdf) | [`unidade-03/`](../unidade-03/exercicios.md): F3, F5, I1, I4, I5 e D1 a D5 |
 
-As Aulas 1 e 2 formam a **unidade 1**; a Aula 5 abre a **unidade 3**. As atividades das unidades 2 e 3 já estão liberadas; os slides das demais aulas (inclusive as Aulas 3 e 4, da unidade 2) entram nesta pasta depois de cada aula.
+As Aulas 1 e 2 formam a **unidade 1**; as Aulas 5 e 6 formam a **unidade 3**. As atividades das unidades 2 e 3 já estão liberadas; os slides das demais aulas (inclusive as Aulas 3 e 4, da unidade 2) entram nesta pasta depois de cada aula.
 
 ## Aula 1 – Introdução ao C++ I
 
@@ -35,6 +36,15 @@ As Aulas 1 e 2 formam a **unidade 1**; a Aula 5 abre a **unidade 3**. As ativida
 - **3.4 Ponteiros e endereços:** `int*`, `&`, `*` e `nullptr`; quiz de rastreio de memória (valor apontado × endereço guardado); ponteiros como parâmetros de função; armadilhas (ponteiro não inicializado, `nullptr` desreferenciado e ponteiro pendurado), com um aviso real do `g++`.
 - **Exemplos 15 a 18, 18B e 18C:** declaração, definição e chamada; retorno × `void`; valor × referência; endereço e desreferenciação; `trocar` com ponteiros; validação de `nullptr`.
 - **Atividades 1 e 2 (feitas em sala):** funções de soma, subtração, multiplicação e divisão (com divisor zero) e troca de valores por valor × por referência. Fecha com um exercício rápido de declaração e desreferenciação de ponteiros.
+
+## Aula 6 – Funções e ponteiros II
+
+- **3.5 Aritmética de ponteiros em arrays:** `p + 1` avança um elemento (não um byte); `*(p + i)` equivale a `p[i]`; `p - v` dá a distância em elementos; o acesso só vale dentro do array. Quiz com resposta em diagrama de memória e arrays em funções (ponteiro + tamanho, `const int*` para só ler).
+- **3.6 Memória dinâmica:** `new[]` cria e `delete[]` libera; `nullptr` depois de liberar; leitura de notas com tamanho conhecido só na execução; vazamento de memória (relatório real do `g++ -fsanitize=address`) e comparação com `std::vector`, que se libera sozinho.
+- **3.7 Recursão:** caso-base e progressão; fatorial recursivo, chamadas empilhadas e o limite do `unsigned long long` (0 a 20).
+- **Exemplos 19, 19B, 20, 20B e 21:** percorrer um array por ponteiro, arrays em funções, `new[]`/`delete[]`, notas com memória dinâmica e fatorial recursivo.
+- **Atividades 3 a 5 (feitas em sala):** ponteiros e arrays, memória dinâmica (com a versão em `std::vector`) e recursividade (fatorial recursivo × iterativo).
+- **Projeto integrador:** *Análise de notas* (funções, referência, ponteiros e memória dinâmica; versão com array dinâmico e versão com `std::vector`). Na lista de atividades é a **D1**. Fecha com a síntese da unidade.
 
 ## Depois da aula
 
@@ -77,7 +87,20 @@ As atividades estão em [`unidade-03/exercicios.md`](../unidade-03/exercicios.md
 | 🟡 I2 – Estatísticas devolvidas por referência | Seção 3.3 (`const T&` para entrada e `T&` para saída) |
 | 🟡 I3 – Funções que recebem e devolvem ponteiros | Exemplos 18B e 18C (ponteiros como parâmetros e `nullptr`) |
 
-As demais atividades da unidade 3 (F3, F5, I1, I4, I5 e D1 a D5) combinam com a Aula 6 (aritmética de ponteiros, memória dinâmica e recursão).
+### Depois da Aula 6: unidade 3
+
+| Atividade | Combina com |
+|-----------|-------------|
+| 🟢 F3 – Percorrendo um array por índice e por ponteiro | Atividade 3 da aula e Exemplo 19 |
+| 🟢 F5 – Fatorial recursivo e iterativo | Atividade 5 da aula e Exemplo 21 |
+| 🟡 I1 – Array dinâmico com `new[]` e depois `std::vector` | Atividade 4 da aula e Exemplo 20B |
+| 🟡 I4 – Fibonacci recursivo e o custo das chamadas | Seção 3.7 (recursão e caso-base) |
+| 🟡 I5 – Inverter um array com dois ponteiros | Seção 3.5 (aritmética de ponteiros) e Exemplo 19B |
+| 🔴 D1 – Projeto da unidade: Análise de notas da turma | Projeto integrador da aula |
+| 🔴 D2 – Busca binária recursiva e iterativa | Seções 3.5 e 3.7 (faixas de um array e recursão) |
+| 🔴 D3 – Matriz dinâmica e sua transposta | Seção 3.6 (`new`/`delete[]`) |
+| 🔴 D4 – Torre de Hanói | Seção 3.7 (recursão com duas chamadas) |
+| 🔴 D5 – Mini-biblioteca de strings C com ponteiros | Seção 3.5 (ponteiros e aritmética em `char*`) |
 
 ## Como trazer as aulas novas para a sua cópia
 
