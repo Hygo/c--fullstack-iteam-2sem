@@ -7,7 +7,7 @@ Slides das aulas em PDF. Esta pasta cresce aos poucos: cada aula só aparece aqu
 | 1 | Introdução ao C++ I | 1.1 a 1.3 | [Aula_01_Modulo08_Cpp.pdf](aula-01/Aula_01_Modulo08_Cpp.pdf) | [`unidade-01/`](../unidade-01/exercicios.md): nível fácil (F1 a F5) |
 | 2 | Introdução ao C++ II | 1.4 a 1.6 | [Aula_02_Modulo08_Cpp.pdf](aula-02/Aula_02_Modulo08_Cpp.pdf) | [`unidade-01/`](../unidade-01/exercicios.md): níveis intermediário e difícil (I1 a I5, D1 a D5) |
 
-As Aulas 1 e 2 formam a **unidade 1**.
+As Aulas 1 e 2 formam a **unidade 1**. As atividades das unidades 2 e 3 já estão liberadas; os slides das aulas correspondentes entram nesta pasta depois de cada aula.
 
 ## Aula 1 – Introdução ao C++ I
 
