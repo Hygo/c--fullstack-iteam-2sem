@@ -6,8 +6,9 @@ Slides das aulas em PDF. Esta pasta cresce aos poucos: cada aula só aparece aqu
 |------|------|--------|--------|-----------------------|
 | 1 | Introdução ao C++ I | 1.1 a 1.3 | [Aula_01_Modulo08_Cpp.pdf](aula-01/Aula_01_Modulo08_Cpp.pdf) | [`unidade-01/`](../unidade-01/exercicios.md): nível fácil (F1 a F5) |
 | 2 | Introdução ao C++ II | 1.4 a 1.6 | [Aula_02_Modulo08_Cpp.pdf](aula-02/Aula_02_Modulo08_Cpp.pdf) | [`unidade-01/`](../unidade-01/exercicios.md): níveis intermediário e difícil (I1 a I5, D1 a D5) |
+| 5 | Funções e ponteiros I | 3.1 a 3.4 | [Aula_05_Modulo08_Cpp.pdf](aula-05/Aula_05_Modulo08_Cpp.pdf) | [`unidade-03/`](../unidade-03/exercicios.md): F1, F2, F4, I2 e I3 |
 
-As Aulas 1 e 2 formam a **unidade 1**. As atividades das unidades 2 e 3 já estão liberadas; os slides das aulas correspondentes entram nesta pasta depois de cada aula.
+As Aulas 1 e 2 formam a **unidade 1**; a Aula 5 abre a **unidade 3**. As atividades das unidades 2 e 3 já estão liberadas; os slides das demais aulas (inclusive as Aulas 3 e 4, da unidade 2) entram nesta pasta depois de cada aula.
 
 ## Aula 1 – Introdução ao C++ I
 
@@ -25,6 +26,15 @@ As Aulas 1 e 2 formam a **unidade 1**. As atividades das unidades 2 e 3 já est�
 - **Exemplos 4 a 6:** leitura de idade com validação, nome completo com `getline`, comentários úteis.
 - **Atividades 4 e 5 (feitas em sala):** entrada e saída formatada (`<iomanip>`, `std::fixed` e `std::setprecision`) e documentação de um programa anterior.
 - **Projeto integrador:** *Calculadora de consumo* (produto, preço, quantidade e desconto, com validação e resumo da compra). Na lista de atividades é a **D1**.
+
+## Aula 5 – Funções e ponteiros I
+
+- **3.1 Definição e chamada de funções:** protótipo (declaração), definição e chamada; `void` para funções que só executam uma ação.
+- **3.2 Parâmetros e retorno:** parâmetro (na assinatura) × argumento (na chamada); `return` e tipo de retorno.
+- **3.3 Passagem por valor e por referência:** cópia × o próprio objeto; as três formas de passar um argumento (valor, `T&` e `const T&`) e as mensagens reais do compilador quando se usa a errada.
+- **3.4 Ponteiros e endereços:** `int*`, `&`, `*` e `nullptr`; quiz de rastreio de memória (valor apontado × endereço guardado); ponteiros como parâmetros de função; armadilhas (ponteiro não inicializado, `nullptr` desreferenciado e ponteiro pendurado), com um aviso real do `g++`.
+- **Exemplos 15 a 18, 18B e 18C:** declaração, definição e chamada; retorno × `void`; valor × referência; endereço e desreferenciação; `trocar` com ponteiros; validação de `nullptr`.
+- **Atividades 1 e 2 (feitas em sala):** funções de soma, subtração, multiplicação e divisão (com divisor zero) e troca de valores por valor × por referência. Fecha com um exercício rápido de declaração e desreferenciação de ponteiros.
 
 ## Depois da aula
 
@@ -54,6 +64,20 @@ As atividades de fixação estão em [`unidade-01/exercicios.md`](../unidade-01/
 | 🔴 D3 – Conversão encadeada de unidades | Operadores (Aula 1) e formatação da saída |
 | 🔴 D4 – Dinheiro sem surpresa | Precisão do `double` (Aula 1) e formatação da saída |
 | 🔴 D5 – Relógio: segundos para dias, horas, minutos e segundos | Divisão inteira e resto; o enunciado apresenta `std::setfill` e `std::setw` |
+
+### Depois da Aula 5: unidade 3
+
+As atividades estão em [`unidade-03/exercicios.md`](../unidade-03/exercicios.md).
+
+| Atividade | Combina com |
+|-----------|-------------|
+| 🟢 F1 – Calculadora organizada em funções | Atividade 1 da aula (protótipo, definição e chamada) |
+| 🟢 F2 – Trocar dois valores: por valor ou por referência? | Atividade 2 da aula e Exemplo 17 |
+| 🟢 F4 – Funções com retorno e funções `void` | Seção 3.2 e Exemplo 16 |
+| 🟡 I2 – Estatísticas devolvidas por referência | Seção 3.3 (`const T&` para entrada e `T&` para saída) |
+| 🟡 I3 – Funções que recebem e devolvem ponteiros | Exemplos 18B e 18C (ponteiros como parâmetros e `nullptr`) |
+
+As demais atividades da unidade 3 (F3, F5, I1, I4, I5 e D1 a D5) combinam com a Aula 6 (aritmética de ponteiros, memória dinâmica e recursão).
 
 ## Como trazer as aulas novas para a sua cópia
 
