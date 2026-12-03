@@ -8,8 +8,10 @@ Slides das aulas em PDF. Esta pasta cresce aos poucos: cada aula só aparece aqu
 | 2 | Introdução ao C++ II | 1.4 a 1.6 | [Aula_02_Modulo08_Cpp.pdf](aula-02/Aula_02_Modulo08_Cpp.pdf) | [`unidade-01/`](../unidade-01/exercicios.md): níveis intermediário e difícil (I1 a I5, D1 a D5) |
 | 5 | Funções e ponteiros I | 3.1 a 3.4 | [Aula_05_Modulo08_Cpp.pdf](aula-05/Aula_05_Modulo08_Cpp.pdf) | [`unidade-03/`](../unidade-03/exercicios.md): F1, F2, F4, I2 e I3 |
 | 6 | Funções e ponteiros II | 3.5 a 3.8 | [Aula_06_Modulo08_Cpp.pdf](aula-06/Aula_06_Modulo08_Cpp.pdf) | [`unidade-03/`](../unidade-03/exercicios.md): F3, F5, I1, I4, I5 e D1 a D5 |
+| 7 | Programação orientada a objetos I | 4.1 a 4.4 | [Aula_07_Modulo08_Cpp.pdf](aula-07/Aula_07_Modulo08_Cpp.pdf) | Unidade 4: atividades em breve |
+| 8 | Programação orientada a objetos II | 4.5 a 4.8 | [Aula_08_Modulo08_Cpp.pdf](aula-08/Aula_08_Modulo08_Cpp.pdf) | Unidade 4: atividades em breve |
 
-As Aulas 1 e 2 formam a **unidade 1**; as Aulas 5 e 6 formam a **unidade 3**. As atividades das unidades 2 e 3 já estão liberadas; os slides das demais aulas (inclusive as Aulas 3 e 4, da unidade 2) entram nesta pasta depois de cada aula.
+As Aulas 1 e 2 formam a **unidade 1**; as Aulas 5 e 6, a **unidade 3**; as Aulas 7 e 8, a **unidade 4**. As atividades das unidades 1, 2 e 3 já estão liberadas; as da unidade 4 serão liberadas em breve. Os slides das demais aulas (inclusive as Aulas 3 e 4, da unidade 2) entram nesta pasta depois de cada aula.
 
 ## Aula 1 – Introdução ao C++ I
 
@@ -45,6 +47,24 @@ As Aulas 1 e 2 formam a **unidade 1**; as Aulas 5 e 6 formam a **unidade 3**. As
 - **Exemplos 19, 19B, 20, 20B e 21:** percorrer um array por ponteiro, arrays em funções, `new[]`/`delete[]`, notas com memória dinâmica e fatorial recursivo.
 - **Atividades 3 a 5 (feitas em sala):** ponteiros e arrays, memória dinâmica (com a versão em `std::vector`) e recursividade (fatorial recursivo × iterativo).
 - **Projeto integrador:** *Análise de notas* (funções, referência, ponteiros e memória dinâmica; versão com array dinâmico e versão com `std::vector`). Na lista de atividades é a **D1**. Fecha com a síntese da unidade.
+
+## Aula 7 – Programação orientada a objetos I
+
+- **4.1 Classes e objetos:** classe = dados (atributos) + operações (métodos); objeto = instância da classe. A `ContaBancaria` mostra a classe protegendo a própria regra de negócio: o saldo é privado e só muda por métodos que validam o valor.
+- **4.2 Construtores e destrutores:** lista de inicialização no construtor; destrutor executado no fim da vida do objeto (RAII). Quiz de ciclo de vida: a ordem das mensagens em escopos aninhados (a destruição segue a ordem inversa) e o objeto criado com `new` que nunca é destruído.
+- **4.3 Encapsulamento:** `public` (interface), `private` (estado interno) e `protected` (também visível nas derivadas); a mensagem real do compilador ao tentar alterar um atributo privado.
+- **4.4 Herança simples, múltipla e virtual:** `Funcionario` e `Gerente` (ordem de construção e de destruição); herança de duas bases; a ambiguidade real do diamante sem `virtual` e a solução com herança virtual (uma única subinstância da base).
+- **Exemplos 22, 22B, 23, 24, 25, 25B e 26:** criação de objetos, conta bancária, ciclo de vida, controle de acesso, herança simples e múltipla, funcionário e gerente, herança virtual.
+- **Atividades 1 a 4 (feitas em sala):** classe `Livro` com `emprestar` e `devolver`; `Marcador` que registra construção e destruição; `Conta` com saldo privado, depósito e saque validados; `Pessoa`, `Estudante`, `Trabalhador` e a classe que combina os dois papéis. Fecha com composição × herança.
+
+## Aula 8 – Programação orientada a objetos II
+
+- **4.5 Polimorfismo e funções virtuais:** `virtual`, `override` e classe abstrata (`= 0`, método puro); `void imprimir(const Forma& forma)` aceitando qualquer forma; `Retangulo` e `Circulo` calculando a área por despacho dinâmico. Caça ao erro: `delete` por ponteiro para a base sem destrutor virtual, com o aviso real do `g++` (`-Wdelete-non-virtual-dtor`).
+- **4.6 Sobrecarga de operadores:** `+` para somar pontos e `Dinheiro` com `+`, `<` e `<<` (guardado em centavos, em `long`); o leitor espera que `+` some. Cada expressão é lida como uma chamada de função.
+- **4.7 Templates:** função genérica (`maior<T>`), classe genérica `Caixa<T>` e `Pilha<T>` sobre `std::vector`, usada com `int` e `std::string`; as operações usadas pelo template (aqui, `<`) precisam existir para cada tipo.
+- **Exemplos 27, 27B, 28, 28B, 29, 30 e 30B:** despacho dinâmico, formas geométricas, soma de pontos, dinheiro com operadores, template de função, template de classe, pilha genérica.
+- **Atividades 5 a 7 (feitas em sala):** polimorfismo (`Forma` abstrata), sobrecarga de operador (`Vetor2D` com `+`) e templates (`menor` e `Par<T>`).
+- **Projeto integrador:** *Cadastro orientado a objetos* (produtos com atributos privados e construtor que sanea entradas inválidas, produto perecível derivado, descrição polimórfica, operador para combinar quantidades e `Par<T>`). Fecha com a síntese da unidade 4.
 
 ## Depois da aula
 
@@ -101,6 +121,10 @@ As atividades estão em [`unidade-03/exercicios.md`](../unidade-03/exercicios.md
 | 🔴 D3 – Matriz dinâmica e sua transposta | Seção 3.6 (`new`/`delete[]`) |
 | 🔴 D4 – Torre de Hanói | Seção 3.7 (recursão com duas chamadas) |
 | 🔴 D5 – Mini-biblioteca de strings C com ponteiros | Seção 3.5 (ponteiros e aritmética em `char*`) |
+
+### Depois das Aulas 7 e 8: unidade 4
+
+As atividades de fixação da unidade 4 (programação orientada a objetos) ainda não foram liberadas. Quando forem, esta seção passa a indicar quais combinam com cada aula, como nas unidades anteriores.
 
 ## Como trazer as aulas novas para a sua cópia
 
