@@ -8,10 +8,10 @@ Slides das aulas em PDF. Esta pasta cresce aos poucos: cada aula só aparece aqu
 | 2 | Introdução ao C++ II | 1.4 a 1.6 | [Aula_02_Modulo08_Cpp.pdf](aula-02/Aula_02_Modulo08_Cpp.pdf) | [`unidade-01/`](../unidade-01/exercicios.md): níveis intermediário e difícil (I1 a I5, D1 a D5) |
 | 5 | Funções e ponteiros I | 3.1 a 3.4 | [Aula_05_Modulo08_Cpp.pdf](aula-05/Aula_05_Modulo08_Cpp.pdf) | [`unidade-03/`](../unidade-03/exercicios.md): F1, F2, F4, I2 e I3 |
 | 6 | Funções e ponteiros II | 3.5 a 3.8 | [Aula_06_Modulo08_Cpp.pdf](aula-06/Aula_06_Modulo08_Cpp.pdf) | [`unidade-03/`](../unidade-03/exercicios.md): F3, F5, I1, I4, I5 e D1 a D5 |
-| 7 | Programação orientada a objetos I | 4.1 a 4.4 | [Aula_07_Modulo08_Cpp.pdf](aula-07/Aula_07_Modulo08_Cpp.pdf) | Unidade 4: atividades em breve |
-| 8 | Programação orientada a objetos II | 4.5 a 4.8 | [Aula_08_Modulo08_Cpp.pdf](aula-08/Aula_08_Modulo08_Cpp.pdf) | Unidade 4: atividades em breve |
+| 7 | Programação orientada a objetos I | 4.1 a 4.4 | [Aula_07_Modulo08_Cpp.pdf](aula-07/Aula_07_Modulo08_Cpp.pdf) | [`unidade-04/`](../unidade-04/exercicios.md): F1 a F4, I1, I5 e D2 |
+| 8 | Programação orientada a objetos II | 4.5 a 4.8 | [Aula_08_Modulo08_Cpp.pdf](aula-08/Aula_08_Modulo08_Cpp.pdf) | [`unidade-04/`](../unidade-04/exercicios.md): F5, I2 a I4, D1, D3, D4 e D5 |
 
-As Aulas 1 e 2 formam a **unidade 1**; as Aulas 5 e 6, a **unidade 3**; as Aulas 7 e 8, a **unidade 4**. As atividades das unidades 1, 2 e 3 já estão liberadas; as da unidade 4 serão liberadas em breve. Os slides das demais aulas (inclusive as Aulas 3 e 4, da unidade 2) entram nesta pasta depois de cada aula.
+As Aulas 1 e 2 formam a **unidade 1**; as Aulas 5 e 6, a **unidade 3**; as Aulas 7 e 8, a **unidade 4**. As atividades das unidades 1 a 4 já estão liberadas. Os slides das demais aulas (inclusive as Aulas 3 e 4, da unidade 2) entram nesta pasta depois de cada aula.
 
 ## Aula 1 – Introdução ao C++ I
 
@@ -64,7 +64,7 @@ As Aulas 1 e 2 formam a **unidade 1**; as Aulas 5 e 6, a **unidade 3**; as Aulas
 - **4.7 Templates:** função genérica (`maior<T>`), classe genérica `Caixa<T>` e `Pilha<T>` sobre `std::vector`, usada com `int` e `std::string`; as operações usadas pelo template (aqui, `<`) precisam existir para cada tipo.
 - **Exemplos 27, 27B, 28, 28B, 29, 30 e 30B:** despacho dinâmico, formas geométricas, soma de pontos, dinheiro com operadores, template de função, template de classe, pilha genérica.
 - **Atividades 5 a 7 (feitas em sala):** polimorfismo (`Forma` abstrata), sobrecarga de operador (`Vetor2D` com `+`) e templates (`menor` e `Par<T>`).
-- **Projeto integrador:** *Cadastro orientado a objetos* (produtos com atributos privados e construtor que sanea entradas inválidas, produto perecível derivado, descrição polimórfica, operador para combinar quantidades e `Par<T>`). Fecha com a síntese da unidade 4.
+- **Projeto integrador:** *Cadastro orientado a objetos* (produtos com atributos privados e construtor que sanea entradas inválidas, produto perecível derivado, descrição polimórfica, operador para combinar quantidades e `Par<T>`). Na lista de atividades é a **D1**. Fecha com a síntese da unidade 4.
 
 ## Depois da aula
 
@@ -122,9 +122,32 @@ As atividades estão em [`unidade-03/exercicios.md`](../unidade-03/exercicios.md
 | 🔴 D4 – Torre de Hanói | Seção 3.7 (recursão com duas chamadas) |
 | 🔴 D5 – Mini-biblioteca de strings C com ponteiros | Seção 3.5 (ponteiros e aritmética em `char*`) |
 
-### Depois das Aulas 7 e 8: unidade 4
+### Depois da Aula 7: unidade 4
 
-As atividades de fixação da unidade 4 (programação orientada a objetos) ainda não foram liberadas. Quando forem, esta seção passa a indicar quais combinam com cada aula, como nas unidades anteriores.
+As atividades estão em [`unidade-04/exercicios.md`](../unidade-04/exercicios.md).
+
+| Atividade | Combina com |
+|-----------|-------------|
+| 🟢 F1 – Classe `Livro`: emprestar e devolver | Atividade 1 da aula e Exemplo 22 |
+| 🟢 F2 – Ordem de construtores e destrutores | Atividade 2 da aula e Exemplo 23 (ciclo de vida) |
+| 🟢 F3 – Conta bancária com encapsulamento | Atividade 3 da aula e Exemplos 22B e 24 |
+| 🟢 F4 – Classe `Retangulo` com métodos `const` | Seções 4.1 e 4.3 (construtor que valida e métodos de consulta) |
+| 🟡 I1 – Herança simples: `Pessoa`, `Estudante` e `Trabalhador` | Atividade 4 da aula e Exemplos 25 e 25B |
+| 🟡 I5 – `Buffer`: uma classe que cuida da própria memória | Seção 4.2 (destrutor e RAII) e Exemplo 23 |
+| 🔴 D2 – Herança múltipla e o problema do diamante | Seção 4.4 e Exemplo 26 (herança virtual) |
+
+### Depois da Aula 8: unidade 4
+
+| Atividade | Combina com |
+|-----------|-------------|
+| 🟢 F5 – Sobrecarga de operadores: `Vetor2D` | Atividade 6 da aula e Exemplo 28 |
+| 🟡 I2 – Polimorfismo com `Forma` abstrata | Atividade 5 da aula e Exemplos 27 e 27B |
+| 🟡 I3 – Templates de função: `menor`, `somaArray` e `trocar` | Atividade 7 da aula e Exemplo 29 |
+| 🟡 I4 – Classe template `Par<A, B>` | Atividade 7 da aula e Exemplo 30 |
+| 🔴 D1 – Projeto da unidade: Cadastro orientado a objetos | Projeto integrador da aula |
+| 🔴 D3 – Folha de pagamento polimórfica | Seção 4.5 (ponteiros para a base, `override` e destrutor virtual) e Exemplo 27B |
+| 🔴 D4 – Classe `Fracao` com operadores sobrecarregados | Seção 4.6 e Exemplo 28B |
+| 🔴 D5 – Pilha genérica e verificador de parênteses | Seção 4.7 e Exemplo 30B |
 
 ## Como trazer as aulas novas para a sua cópia
 

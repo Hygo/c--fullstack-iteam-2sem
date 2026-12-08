@@ -18,7 +18,7 @@ Como a nota é calculada: [AVALIACAO.md](AVALIACAO.md).
 | [`unidade-01/`](unidade-01/) | Introdução ao C++ | 15 (5 🟢 · 5 🟡 · 5 🔴) | Liberado |
 | [`unidade-02/`](unidade-02/) | Estruturas de controle | 15 (5 🟢 · 5 🟡 · 5 🔴) | Liberado |
 | [`unidade-03/`](unidade-03/) | Funções e ponteiros | 15 (5 🟢 · 5 🟡 · 5 🔴) | Liberado |
-| `unidade-04/` | Programação orientada a objetos | 15 (5 🟢 · 5 🟡 · 5 🔴) | Em breve |
+| [`unidade-04/`](unidade-04/) | Programação orientada a objetos | 15 (5 🟢 · 5 🟡 · 5 🔴) | Liberado |
 | `unidade-05/` | Bibliotecas e recursos avançados | 15 (5 🟢 · 5 🟡 · 5 🔴) | Em breve |
 | `projetos/` | **Projeto final:** API + banco de dados + front-end, em equipes de 4 | 1 projeto (3 temas) | Em breve |
 
