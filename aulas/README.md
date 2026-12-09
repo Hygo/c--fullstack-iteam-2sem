@@ -11,7 +11,7 @@ Slides das aulas em PDF. Esta pasta cresce aos poucos: cada aula só aparece aqu
 | 7 | Programação orientada a objetos I | 4.1 a 4.4 | [Aula_07_Modulo08_Cpp.pdf](aula-07/Aula_07_Modulo08_Cpp.pdf) | [`unidade-04/`](../unidade-04/exercicios.md): F1 a F4, I1, I5 e D2 |
 | 8 | Programação orientada a objetos II | 4.5 a 4.8 | [Aula_08_Modulo08_Cpp.pdf](aula-08/Aula_08_Modulo08_Cpp.pdf) | [`unidade-04/`](../unidade-04/exercicios.md): F5, I2 a I4, D1, D3, D4 e D5 |
 
-As Aulas 1 e 2 formam a **unidade 1**; as Aulas 5 e 6, a **unidade 3**; as Aulas 7 e 8, a **unidade 4**. As atividades das unidades 1 a 4 já estão liberadas. Os slides das demais aulas (inclusive as Aulas 3 e 4, da unidade 2) entram nesta pasta depois de cada aula.
+As Aulas 1 e 2 formam a **unidade 1**; as Aulas 5 e 6, a **unidade 3**; as Aulas 7 e 8, a **unidade 4**; as Aulas 9 e 10, a **unidade 5**. As atividades das unidades 1 a 5 já estão liberadas. Os slides das demais aulas (as Aulas 3 e 4, da unidade 2, e as Aulas 9 e 10, da unidade 5) entram nesta pasta depois de cada aula.
 
 ## Aula 1 – Introdução ao C++ I
 
@@ -148,6 +148,10 @@ As atividades estão em [`unidade-04/exercicios.md`](../unidade-04/exercicios.md
 | 🔴 D3 – Folha de pagamento polimórfica | Seção 4.5 (ponteiros para a base, `override` e destrutor virtual) e Exemplo 27B |
 | 🔴 D4 – Classe `Fracao` com operadores sobrecarregados | Seção 4.6 e Exemplo 28B |
 | 🔴 D5 – Pilha genérica e verificador de parênteses | Seção 4.7 e Exemplo 30B |
+
+### Unidade 5: Bibliotecas e recursos avançados
+
+As atividades estão em [`unidade-05/exercicios.md`](../unidade-05/exercicios.md). A tabela "atividade ↔ aula" entra aqui junto com os slides das Aulas 9 e 10.
 
 ## Como trazer as aulas novas para a sua cópia
 
