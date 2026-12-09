@@ -10,8 +10,10 @@ Slides das aulas em PDF. Esta pasta cresce aos poucos: cada aula só aparece aqu
 | 6 | Funções e ponteiros II | 3.5 a 3.8 | [Aula_06_Modulo08_Cpp.pdf](aula-06/Aula_06_Modulo08_Cpp.pdf) | [`unidade-03/`](../unidade-03/exercicios.md): F3, F5, I1, I4, I5 e D1 a D5 |
 | 7 | Programação orientada a objetos I | 4.1 a 4.4 | [Aula_07_Modulo08_Cpp.pdf](aula-07/Aula_07_Modulo08_Cpp.pdf) | [`unidade-04/`](../unidade-04/exercicios.md): F1 a F4, I1, I5 e D2 |
 | 8 | Programação orientada a objetos II | 4.5 a 4.8 | [Aula_08_Modulo08_Cpp.pdf](aula-08/Aula_08_Modulo08_Cpp.pdf) | [`unidade-04/`](../unidade-04/exercicios.md): F5, I2 a I4, D1, D3, D4 e D5 |
+| 9 | Bibliotecas e recursos avançados I | 5.1 a 5.4 | [Aula_09_Modulo08_Cpp.pdf](aula-09/Aula_09_Modulo08_Cpp.pdf) | [`unidade-05/`](../unidade-05/exercicios.md): F1, F2, F4, F5, I1, I4 e I5 |
+| 10 | Bibliotecas e recursos avançados II | 5.5 a 5.8 | [Aula_10_Modulo08_Cpp.pdf](aula-10/Aula_10_Modulo08_Cpp.pdf) | [`unidade-05/`](../unidade-05/exercicios.md): F3, I2, I3 e D1 a D5 |
 
-As Aulas 1 e 2 formam a **unidade 1**; as Aulas 5 e 6, a **unidade 3**; as Aulas 7 e 8, a **unidade 4**; as Aulas 9 e 10, a **unidade 5**. As atividades das unidades 1 a 5 já estão liberadas. Os slides das demais aulas (as Aulas 3 e 4, da unidade 2, e as Aulas 9 e 10, da unidade 5) entram nesta pasta depois de cada aula.
+As Aulas 1 e 2 formam a **unidade 1**; as Aulas 5 e 6, a **unidade 3**; as Aulas 7 e 8, a **unidade 4**; as Aulas 9 e 10, a **unidade 5**. As atividades das unidades 1 a 5 já estão liberadas. Os slides das Aulas 3 e 4 (unidade 2) entram nesta pasta depois de cada aula.
 
 ## Aula 1 – Introdução ao C++ I
 
@@ -65,6 +67,24 @@ As Aulas 1 e 2 formam a **unidade 1**; as Aulas 5 e 6, a **unidade 3**; as Aulas
 - **Exemplos 27, 27B, 28, 28B, 29, 30 e 30B:** despacho dinâmico, formas geométricas, soma de pontos, dinheiro com operadores, template de função, template de classe, pilha genérica.
 - **Atividades 5 a 7 (feitas em sala):** polimorfismo (`Forma` abstrata), sobrecarga de operador (`Vetor2D` com `+`) e templates (`menor` e `Par<T>`).
 - **Projeto integrador:** *Cadastro orientado a objetos* (produtos com atributos privados e construtor que sanea entradas inválidas, produto perecível derivado, descrição polimórfica, operador para combinar quantidades e `Par<T>`). Na lista de atividades é a **D1**. Fecha com a síntese da unidade 4.
+
+## Aula 9 – Bibliotecas e recursos avançados I
+
+- **5.1 Containers da STL:** `vector` (sequência contígua), `list` (lista encadeada), `map` (chaves ordenadas) e `unordered_map` (tabela hash, sem ordem garantida); a escolha depende de acesso, inserção, ordenação e consumo de memória.
+- **5.2 Iteradores e algoritmos:** `begin()` é o primeiro elemento e `end()` a posição depois do último (nunca se desreferencia `end()`); `std::sort` (exige acesso aleatório; a `list` tem o seu `sort()`), `std::find` e `std::count_if` com lambda.
+- **5.3 Manipulação de strings:** concatenar com `+`, `size()` (conta unidades de armazenamento, não caracteres visuais em UTF-8), `find()` (devolve `std::string::npos` quando não encontra) e `substr(posição, tamanho)`.
+- **5.4 Arquivos com `fstream`:** `ofstream` grava, `ifstream` lê e `fstream` faz as duas coisas; verificar a abertura e a leitura; caminhos relativos partem do diretório de execução.
+- **Exemplos 31 a 34:** `vector`, `map` e `unordered_map` no mesmo programa; `sort`, `find` e `count_if`; operações com `string`; gravação e leitura de um arquivo texto.
+- **Atividades 1 a 4 (feitas em sala):** notas em um `vector` (`sort` e `count_if`); `map` × `unordered_map` (a ordem das chaves); `find` e `substr` com tratamento do trecho ausente; arquivo texto com a média das notas. Fecha com a escolha do container adequado.
+
+## Aula 10 – Bibliotecas e recursos avançados II
+
+- **5.5 Namespaces:** agrupam nomes e evitam conflitos; operador `::` (`escola::dobro(6)`); prefira `std::cout` a `using namespace std;`, que deve ser evitado em arquivos de cabeçalho.
+- **5.6 Expressões lambda:** a lista de captura decide o que a lambda enxerga: `[]` nada, `[x]` uma cópia (mudar `x` depois não afeta a lambda) e `[&x]` o próprio objeto (que precisa continuar existindo).
+- **5.7 Smart pointers (`<memory>`):** `unique_ptr` (posse exclusiva), `shared_ptr` (posse compartilhada, com contagem de referências) e `weak_ptr` (observa sem prolongar a vida do objeto); prefira `make_unique` e `make_shared` e evite ciclos de `shared_ptr`.
+- **Exemplos 35 a 37:** namespace próprio, captura por valor e por referência, os três smart pointers.
+- **Atividades 5 a 7 (feitas em sala):** namespace `calculo` (`media`, `quadrado` e `dobro`); filtros com lambdas e captura; smart pointers com uma classe que avisa quando é criada e destruída (`use_count()` e `expired()`).
+- **Projeto integrador:** *Cadastro de alunos* (`vector`, `std::string`, `sort` e `copy_if` com lambda, namespace `escola` e `fstream` para salvar e recarregar, validando arquivo inexistente, dado inválido e lista vazia; no fim, onde um smart pointer seria apropriado). Na lista de atividades é a **D1**. Nos slides ele aparece como "projeto final" da aula; o projeto final do curso, em equipes, é outro e ainda não foi liberado. Fecha com a apresentação dos projetos, a síntese da unidade 5 e a revisão geral do módulo.
 
 ## Depois da aula
 
@@ -149,9 +169,32 @@ As atividades estão em [`unidade-04/exercicios.md`](../unidade-04/exercicios.md
 | 🔴 D4 – Classe `Fracao` com operadores sobrecarregados | Seção 4.6 e Exemplo 28B |
 | 🔴 D5 – Pilha genérica e verificador de parênteses | Seção 4.7 e Exemplo 30B |
 
-### Unidade 5: Bibliotecas e recursos avançados
+### Depois da Aula 9: unidade 5
 
-As atividades estão em [`unidade-05/exercicios.md`](../unidade-05/exercicios.md). A tabela "atividade ↔ aula" entra aqui junto com os slides das Aulas 9 e 10.
+As atividades estão em [`unidade-05/exercicios.md`](../unidade-05/exercicios.md).
+
+| Atividade | Combina com |
+|-----------|-------------|
+| 🟢 F1 – Notas em um `vector`: `sort` e `count_if` | Atividade 1 da aula e Exemplo 32 |
+| 🟢 F2 – Separando o nome: `find` e `substr` | Atividade 3 da aula e Exemplo 33 |
+| 🟢 F4 – Alunos por código em um `std::map` | Atividade 2 da aula e Exemplo 31 |
+| 🟢 F5 – Gravando e lendo um arquivo texto | Atividade 4 da aula e Exemplo 34 |
+| 🟡 I1 – `map` × `unordered_map`: contando palavras | Atividade 2 da aula e Exemplo 31 |
+| 🟡 I4 – Lendo um CSV com linhas inválidas | Seções 5.3 e 5.4 (`find`, `substr` e `fstream`) |
+| 🟡 I5 – `std::list` e iteradores: remover, inserir e ordenar | Seções 5.1 e 5.2 (iteradores e `list`) |
+
+### Depois da Aula 10: unidade 5
+
+| Atividade | Combina com |
+|-----------|-------------|
+| 🟢 F3 – Organizando funções em namespaces | Atividade 5 da aula e Exemplo 35 |
+| 🟡 I2 – Filtros com lambdas: captura por valor e por referência | Atividade 6 da aula e Exemplo 36 |
+| 🟡 I3 – `unique_ptr`, `shared_ptr` e `weak_ptr` em ação | Atividade 7 da aula e Exemplo 37 |
+| 🔴 D1 – Projeto da unidade: Cadastro de alunos | Projeto integrador da aula |
+| 🔴 D2 – Ranking de palavras de um texto | Seções 5.1, 5.3 e 5.4 (`map`, strings e arquivo) e a lambda do `sort` (5.6) |
+| 🔴 D3 – Árvore de tarefas: `shared_ptr` e `weak_ptr` sem ciclos | Seção 5.7 e Exemplo 37 |
+| 🔴 D4 – Relatório de vendas só com algoritmos da STL | Seções 5.2 e 5.6 (algoritmos com lambdas) |
+| 🔴 D5 – Analisador de arquivo de log | Seções 5.3, 5.4 e 5.6 (strings, arquivo e `sort` com lambda) |
 
 ## Como trazer as aulas novas para a sua cópia
 
