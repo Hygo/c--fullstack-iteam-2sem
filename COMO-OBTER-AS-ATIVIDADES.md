@@ -91,9 +91,7 @@ O mesmo vale para as aulas: `git checkout professor/main -- aulas` traz os slide
 
 ## 7. Projeto final em equipe (equipes de 4)
 
-> Esta seção só vale depois que o professor liberar a pasta `projetos/` (previsto para o fim da unidade 5). Até lá, ela serve apenas para você saber como será.
-
-O projeto fica na pasta `projetos/`. Em vez de uma cópia por aluno, a equipe usa **uma única cópia**:
+O projeto fica na pasta [`projetos/`](projetos/). Em vez de uma cópia por aluno, a equipe usa **uma única cópia**:
 
 1. **Um** integrante cria a cópia da equipe (passo 1), com o nome `cpp-fullstack-equipe-NOME` (troque `NOME` pelo nome da equipe).
 2. Esse integrante convida os outros três em *Settings → Collaborators* e convida também o usuário `Hygo`.
